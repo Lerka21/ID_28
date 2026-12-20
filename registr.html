@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="pra.css">
+</head>
+<body>
+<div class="box">
+    <h1>Регистрация</h1>
+    <form>
+        <label>Логин</label>
+        <input type="text" placeholder="Логин" minlength="4" maxlength="8"
+        pattern="[A-Za-z0-9]" required title="В формате латиница и цифры" class="login">
+
+
+        <label>Пароль</label>
+        <input type="password"  placeholder="Пароль" class="password" minlength="8" required title="Минимальное количесвтво символов 6">
+
+
+        <label>ФИО</label>
+        <input type="text" class="fio"  placeholder="ФИО"
+        pattern="[А-Яа-яЁё ]+" required>
+
+
+        <label>Электронная почта</label>
+        <input type="email" class="mail"  placeholder="Почта" title="Формат:ivan@gmail.com" required>
+
+
+        <label>Телефон</label>
+        <input type="tel" placeholder="Телефон" class="phone" 
+        pattern="8\([0-9]{3}\)[0-9]{3}-[0-9]{2}-[0-9]{2}" required title="Формат:8(ХХХ)ХХХ-ХХ-ХХ">
+
+
+        <button type="submit" class="btn" href="avtoriz.html">Зарегестрироваться</button>
+    </form>
+
+
+    <p class="link">
+        Уже зарегистрированы?
+        <a href="avtoriz.html">Войти</a>
+    </p>
+</div>
+    <script src="pr.js"></script>
+</body>
+</html>
